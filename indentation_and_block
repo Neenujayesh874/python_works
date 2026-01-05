@@ -1,0 +1,15 @@
+menu :
+
+    breakfast :
+        "tea"
+        "coffee"
+        "idly"
+        "dosa"
+
+    lunch :
+        "meals"
+        "biriyani"
+
+    dinner :
+        "arabian-rice"
+        "fruits"

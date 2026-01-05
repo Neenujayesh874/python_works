@@ -1,0 +1,1 @@
+st.get("name"):st.get("mcq_score")
